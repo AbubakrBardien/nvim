@@ -74,7 +74,7 @@ return {
 			vim.keymap.set("n", "<leader>do", dap.step_out,  { desc = "DAP: Step Out" })
 			-- stylua: ignore end
 
-			vim.keymap.set("n", "<leader>dt", function()
+			vim.keymap.set("n", "<leader>t", function()
 				dap.terminate()
 				dapui.close()
 			end, { desc = "DAP: Terminate" })

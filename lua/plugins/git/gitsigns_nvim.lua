@@ -19,7 +19,7 @@ return {
 		vim.keymap.set("n", "[c",         function() gitsigns.nav_hunk("prev") end, { desc = "Go to Previous Hunk" })
 		vim.keymap.set("n", "<leader>hp", gitsigns.preview_hunk_inline,             { desc = "Preview Hunk" })
 		vim.keymap.set("n", "<leader>ht", gitsigns.stage_hunk,                      { desc = "Stage/Unstage Hunk" })
-		vim.keymap.set("n", "<leader>tb", gitsigns.toggle_current_line_blame,       { desc = "Toggle Git Blame" })
+		-- vim.keymap.set("n", "<leader>tb", gitsigns.toggle_current_line_blame,       { desc = "Toggle Git Blame" })
 		-- stylua: ignore end
 	end,
 }
