@@ -1,6 +1,7 @@
 return {
 	{
 		"mfussenegger/nvim-dap",
+		branch = "master", -- fixed an issue that was not patched on tag "0.10.0"
 		config = function()
 			local dap = require("dap")
 
