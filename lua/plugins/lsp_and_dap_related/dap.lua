@@ -20,7 +20,12 @@ return {
 					type = "codelldb", -- must match the key in dap.adapters
 					request = "launch",
 					program = function()
-						return vim.fn.input("Path to executable: ", vim.fn.getcwd() .. "/", "file")
+						return require("dap.utils").pick_file {
+							path = vim.fn.getcwd(),
+							filter = function(path)
+								return vim.fn.executable(path) == 1
+							end,
+						}
 					end,
 					cwd = "${workspaceFolder}",
 					stopOnEntry = false,
