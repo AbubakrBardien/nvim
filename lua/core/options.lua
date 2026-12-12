@@ -11,7 +11,7 @@ vim.opt.cursorline = true         -- Enable cursor line highlighting -- Also set
 
 ---- Indenting ----
 vim.opt.tabstop = 4               -- Number of spaces a real tab character is displayed as
-vim.opt.shiftwidth = 4            -- Number of spaces an indent/un-indent action is
+vim.opt.shiftwidth = 4            -- Number of spaces an indent/un-indent action is (also set in 'brace_split.lua')
 vim.opt.smartindent = true        -- Smart automatic indentation
 
 ---- Search Settings ----
