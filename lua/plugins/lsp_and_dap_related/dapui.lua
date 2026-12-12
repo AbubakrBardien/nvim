@@ -124,6 +124,15 @@ return {
 			end
 		end, { desc = "DAP: Toggle Conditional Breakpoint" })
 
+		vim.keymap.set("n", "<leader>dl", function()
+			dap.list_breakpoints()
+			vim.cmd("copen")
+		end, { desc = "DAP: List breakpoints" })
+
+		vim.keymap.set("n", "<leader>dB", function()
+			dap.clear_breakpoints()
+		end, { desc = "DAP: Clear all breakpoints" })
+
 		---------------------
 
 		-- stylua: ignore start
