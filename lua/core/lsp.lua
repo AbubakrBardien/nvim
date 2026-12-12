@@ -18,7 +18,6 @@ return {
 
 	vim.diagnostic.config {
 		virtual_text = false,
-		update_in_insert = true,
 		signs = {
 			text = {
 				[vim.diagnostic.severity.ERROR] = "",
